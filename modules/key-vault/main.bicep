@@ -143,7 +143,7 @@ var keyVaultCertificateUserRoleDefinitionId = subscriptionResourceId('Microsoft.
 // Resources
 // =============================================================================
 
-resource keyVault 'Microsoft.KeyVault/vaults@2024-11-01' = {
+resource keyVault 'Microsoft.KeyVault/vaults@2025-05-01' = {
   name: keyVaultName
   location: location
   tags: tags
@@ -198,7 +198,7 @@ resource certificateUserRoleAssignments 'Microsoft.Authorization/roleAssignments
 // Keys the vault is created holding. The private half never leaves it: an application is granted a
 // crypto role and asks the vault to sign, rather than being handed key material it would then have
 // to protect.
-resource vaultKeys 'Microsoft.KeyVault/vaults/keys@2024-11-01' = [
+resource vaultKeys 'Microsoft.KeyVault/vaults/keys@2025-05-01' = [
   for key in keys: {
     parent: keyVault
     name: key.name

@@ -657,7 +657,7 @@ var resolvedSslCertificates = concat(keyVaultCertificates, explicitCertificates)
 // Existing resources (name-based lookups)
 // =============================================================================
 
-resource keyVault 'Microsoft.KeyVault/vaults@2024-11-01' existing = if (!empty(keyVaultId)) {
+resource keyVault 'Microsoft.KeyVault/vaults@2025-05-01' existing = if (!empty(keyVaultId)) {
   name: keyVaultName
   scope: resourceGroup(keyVaultSubscription, keyVaultResourceGroup)
 }
