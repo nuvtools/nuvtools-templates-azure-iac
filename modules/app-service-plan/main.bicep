@@ -56,7 +56,7 @@ var planName = empty(name) ? autoName : name
 // Resources
 // =============================================================================
 
-resource appServicePlan 'Microsoft.Web/serverfarms@2024-11-01' = {
+resource appServicePlan 'Microsoft.Web/serverfarms@2025-03-01' = {
   name: planName
   location: location
   tags: tags

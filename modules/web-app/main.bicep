@@ -108,7 +108,7 @@ var identityType = enableSystemAssignedIdentity && hasUserIdentity
 // Resources
 // =============================================================================
 
-resource webApp 'Microsoft.Web/sites@2024-11-01' = {
+resource webApp 'Microsoft.Web/sites@2025-03-01' = {
   name: siteName
   location: location
   tags: tags
